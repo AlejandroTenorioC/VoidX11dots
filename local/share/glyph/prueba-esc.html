@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>Prueba Esc</title>
+<style>body{background:#111;color:#eee;font:20px sans-serif;display:grid;place-items:center;height:100vh;margin:0;text-align:center}button{font-size:22px;padding:14px 28px;border-radius:12px;border:0;cursor:pointer}#log{margin-top:20px;font-family:monospace}</style>
+<div><p>1) Pulsa el botón · 2) da un toque corto a <b>Esc</b></p><button id=b>Entrar a pantalla completa con bloqueo de teclado</button><div id=log></div></div>
+<script>
+const log=t=>document.getElementById('log').innerHTML+=t+'<br>';
+b.onclick=async()=>{try{await document.documentElement.requestFullscreen();
+ if(navigator.keyboard&&navigator.keyboard.lock){await navigator.keyboard.lock(['Escape']);log('✔ bloqueo de teclado ACTIVO: Esc corto debería llegar aquí; mantén Esc para salir')}
+ else log('✘ este navegador no tiene bloqueo de teclado')}catch(e){log('✘ error: '+e)}};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')log('✔ Esc llegó a la página (así llegaría al juego)')});
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement)log('— saliste de pantalla completa')});
+</script>

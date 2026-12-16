@@ -1,0 +1,70 @@
+# GLYPH · paquetes (CachyOS / Arch). En CachyOS todos están en los repos.
+# En Arch puro, los marcados con (AUR) se instalan con paru/yay.
+# escritorio
+i3-wm
+picom
+dunst
+rofi
+rofi-calc
+rofi-emoji
+conky
+stalonetray
+feh
+i3lock-color        # (AUR)
+xss-lock
+dex
+polkit-gnome
+autotiling          # (AUR)
+# bandeja, red, bluetooth, portapapeles
+network-manager-applet
+nm-connection-editor
+blueman
+bluez-utils
+clipmenu
+xclip
+# audio, música, energía, pantalla
+cava
+playerctl
+pamixer
+pavucontrol
+brightnessctl
+power-profiles-daemon
+gammastep
+# capturas, grabación, fondo animado
+flameshot
+maim
+slop
+imagemagick
+ffmpeg
+ffmpegthumbnailer
+gst-plugins-bad
+gst-plugins-ugly
+# utilidades X11
+xdotool
+xcape
+xcolor              # (AUR)
+yad
+libnotify
+xorg-xrandr
+xorg-xrdb
+xorg-xset
+xorg-xsetroot
+xorg-setxkbmap
+xorg-xdpyinfo
+xorg-xinput
+arandr
+curl
+# paneles en Python (islas, centro de control, Prefs)
+python
+python-gobject
+python-cairo
+python-i3ipc
+python-xlib
+gtk3
+# terminal, archivos, tema
+kitty
+alacritty
+thunar
+ttf-jetbrains-mono-nerd
+adw-gtk-theme
+papirus-icon-theme

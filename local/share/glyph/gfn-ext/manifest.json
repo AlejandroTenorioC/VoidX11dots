@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "GFN Esc (Glyph)",
+  "version": "1.0",
+  "description": "En GeForce NOW: se presenta como Chrome y activa el bloqueo de teclado en pantalla completa (Esc corto = juego, mantener Esc = salir).",
+  "content_scripts": [{
+    "matches": ["https://play.geforcenow.com/*"],
+    "js": ["gfn.js"],
+    "run_at": "document_start",
+    "world": "MAIN",
+    "all_frames": true
+  }]
+}

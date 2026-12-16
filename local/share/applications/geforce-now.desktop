@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=GeForce NOW
+Comment=Juegos en la nube en ventana (Ctrl+Shift atrapa el mouse)
+Exec=@HOME@/.config/i3/scripts/gfn-window.sh
+Icon=brave-browser
+Categories=Game;
+StartupWMClass=Xephyr
